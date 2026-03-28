@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>चतुर्भुज ऑग्रो एजन्सी</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0fff0;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0,100,0,0.7), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1603034639355-6a4cce0fbc7c');
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* BUTTON */
+.btn {
+  background: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 40px;
+  text-align: center;
+}
+
+.card {
+  display: inline-block;
+  width: 260px;
+  margin: 15px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px #aaa;
+  background: white;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 10px;
+}
+
+/* ORDER */
+.order {
+  text-align: center;
+  padding: 40px;
+}
+
+input {
+  padding: 12px;
+  margin: 8px;
+  width: 220px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: green;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+}
+
+/* PAYMENT */
+.payment {
+  background: #e8ffe8;
+  padding: 30px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>चतुर्भुज ऑग्रो एजन्सी</h1>
+  <p>“एकता, गुणवत्ता आणि प्रगती”</p>
+  <br>
+  <a class="btn" href="https://wa.me/919422903007">Order on WhatsApp</a>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+  <h2>Our Products</h2>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1582727468254-c5c0c94c3c3e">
+    <h3>🥚 Fresh Eggs</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1603034639355-6a4cce0fbc7c">
+    <h3>🐔 Healthy Chicken</h3>
+  </div>
+</div>
+
+<!-- ORDER -->
+<div class="order">
+  <h2>Place Order</h2>
+
+  <input type="text" id="name" placeholder="नाव"><br>
+  <input type="text" id="phone" placeholder="मोबाईल नंबर"><br>
+  <input type="number" id="eggs" placeholder="Eggs Quantity"><br>
+  <input type="number" id="chicken" placeholder="Chicken Quantity"><br>
+
+  <button onclick="sendWhatsApp()">Order Now</button>
+</div>
+
+<!-- PAYMENT -->
+<div class="payment">
+  <h2>Payment</h2>
+  <p>UPI Accepted</p>
+  <h3>babicat@ybl</h3>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  📞 9422903007  
+  <br>
+  © 2026 चतुर्भुज ऑग्रो एजन्सी
+</footer>
+
+<script>
+function sendWhatsApp() {
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let eggs = document.getElementById("eggs").value;
+  let chicken = document.getElementById("chicken").value;
+
+  let msg = "नवीन ऑर्डर:%0A"
+    + "नाव: " + name + "%0A"
+    + "मोबाईल: " + phone + "%0A"
+    + "Eggs: " + eggs + "%0A"
+    + "Chicken: " + chicken;
+
+  window.open("https://wa.me/919422903007?text=" + msg);
+}
+</script>
+
+</body>
+</html>
